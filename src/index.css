@@ -1,4 +1,18 @@
+/* google font import  montserrat*/
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+/* tailwind import  */
 @import "tailwindcss";
+/* daisy ui import */
 @plugin "daisyui" {
   themes: light --default, cupcake;
+}
+/* custom css  */
+.container2 {
+  @apply mx-auto w-full max-w-[1350px] px-[4%];
+}
+.font-mont {
+  font-family: "Montserrat", sans-serif;
+}
+* {
+  font-family: "Montserrat", sans-serif;
 }

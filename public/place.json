@@ -1,0 +1,47 @@
+[
+  {
+    "name": "COX'S BAZAR",
+    "image": "https://images.pexels.com/photos/1761279/pexels-photo-1761279.jpeg",
+    "description": "Cox’s Bazar is a city, fishing port, and popular tourist destination in Bangladesh, famous for its long natural sea beach."
+  },
+  {
+    "name": "SREEMANGAL",
+    "image": "https://www.grihotagi.com/storage/images/posts/1740289951.webp",
+    "description": "Known for tea gardens and green hills — the Tea Capital of Bangladesh."
+  },
+  {
+    "name": "SUNDARBANS",
+    "image": "https://images.unsplash.com/photo-1552374196-c4e7ffc6e126",
+    "description": "The largest mangrove forest and home to the Royal Bengal Tiger."
+  },
+  {
+    "name": "BANDBARBAN",
+    "image": "https://images.pexels.com/photos/1624509/pexels-photo-1624509.jpeg",
+    "description": "A hill‐town known for deep forest, mountain views and indigenous communities in the Chittagong Hill Tracts."
+  },
+  {
+    "name": "SAJEK VALLEY",
+    "image": "https://huntingworldbeauty.com/wp-content/uploads/2024/12/sajek-valley-0.1-1024x683.jpeg.webp",
+    "description": "A beautiful high altitude valley in the northeast of Bangladesh known for misty hills and tribal culture."
+  },
+  {
+    "name": "KUAKATA",
+    "image": "https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg",
+    "description": "A unique sea‐beach in southern Bangladesh where both sunrise and sunset over the Bay of Bengal can be seen."
+  },
+  {
+    "name": "RANGAMATI",
+    "image": "https://www.shutterstock.com/shutterstock/photos/2408458567/display_1500/stock-photo-rangamati-bangladesh-january-a-hanging-bridge-on-kaptai-lake-in-rangamati-rangamati-2408458567.jpg",
+    "description": "A scenic hill district with lakes and tribal culture, often called the ‘Lake District’ of Bangladesh."
+  },
+  {
+    "name": "PAHARPUR",
+    "image": "https://images.pexels.com/photos/264147/pexels-photo-264147.jpeg",
+    "description": "Home to the ancient Buddhist monastic ruins of the historic Paharpur site — a UNESCO World Heritage Site."
+  },
+  {
+    "name": "KAPTAI LAKE",
+    "image": "https://www.bangladeshtravelandtours.com/wp-content/uploads/2023/04/85-1024x577.jpg",
+    "description": "A large reservoir and scenic lake surrounded by hills and forest in the Rangamati District of Bangladesh."
+  }
+]
